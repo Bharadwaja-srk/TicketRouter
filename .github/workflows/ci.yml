@@ -121,6 +121,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/ticketrouter:latest
-            ghcr.io/${{ github.repository_owner }}/ticketrouter:${{ github.sha }}
+            ghcr.io/bharadwaja-srk/ticketrouter:latest
+            ghcr.io/bharadwaja-srk/ticketrouter:${{ github.sha }}
 
